@@ -1,0 +1,67 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Forest green",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "primary",
+					"color": "#4A7C59",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#D4A843",
+					"name": "Secondary"
+				},
+				{
+					"slug": "foreground",
+					"color": "#2D3A2E",
+					"name": "Foreground"
+				},
+				{
+					"slug": "heading",
+					"color": "#1B2A1C",
+					"name": "Heading"
+				},
+				{
+					"slug": "background",
+					"color": "#F5F7F2",
+					"name": "Background"
+				},
+				{
+					"slug": "surface",
+					"color": "#FFFFFF",
+					"name": "Surface"
+				},
+				{
+					"slug": "footer-bg",
+					"color": "#E2E8DC",
+					"name": "Footer background"
+				},
+				{
+					"slug": "muted",
+					"color": "#6B7D6C",
+					"name": "Muted"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "#FFFFFF"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--heading)",
+						"text": "#FFFFFF"
+					}
+				}
+			}
+		}
+	}
+}

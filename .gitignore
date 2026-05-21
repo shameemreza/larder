@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Node (if build tools added later)
+node_modules/
+package-lock.json
+
+# Composer
+vendor/
+
+# WordPress
+*.log
