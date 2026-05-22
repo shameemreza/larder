@@ -2,7 +2,7 @@
 
 A warm WordPress block theme built for food shops, farm stores, and organic markets. Works with WooCommerce and the Site Editor out of the box.
 
-![Larder theme preview](.github/preview/overview.gif)
+![Larder theme preview](.github/preview/larder-preview.gif)
 
 ## Screenshots
 
@@ -12,11 +12,11 @@ A warm WordPress block theme built for food shops, farm stores, and organic mark
 
 | Single product | Blog archive |
 |---|---|
-| ![Single product](.github/preview/single-product.png) | ![Blog archive](.github/preview/blog-archive.png) |
+| ![Single product](.github/preview/single-product.png) | ![Blog archive](.github/preview/blog.png) |
 
-| Featured image | Footer |
+| Featured products | Footer |
 |---|---|
-| ![Featured image](.github/preview/featured-image.png) | ![Footer](.github/preview/footer.png) |
+| ![Featured products](.github/preview/featured-product.png) | ![Footer](.github/preview/footer.png) |
 
 ## What it does
 
